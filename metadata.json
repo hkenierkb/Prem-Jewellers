@@ -1,0 +1,6 @@
+{
+  "name": "Prem Jewellers",
+  "description": "Premium virtual try-ons using interactive camera AR, custom commissions bespoke wish uploads, and personal style assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
